@@ -186,6 +186,11 @@ struct SearchView: View {
                 }
             }
 
+            WordExamplesView(noun: noun, meaning: translation, language: store.translationLanguage,
+                             showsTranslation: showsTranslation)
+                .id("\(noun.id)|\(store.translationLanguage.rawValue)")
+                .padding(.top, 4)
+
             ReportWordLink(noun: noun, language: store.translationLanguage.rawValue)
                 .padding(.top, 4)
         }
