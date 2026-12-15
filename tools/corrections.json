@@ -93,7 +93,11 @@
     "Kiefer": "DER",
     "Bauer": "DER",
     "Moment": "DER",
-    "Wehe": "DIE"
+    "Wehe": "DIE",
+    "Tee": "DER",
+    "Teller": "DER",
+    "Chor": "DER",
+    "Tau": "DER"
   },
   "fix_plural": {
     "_doc": "Plurais que vieram do homônimo errado. Fallen é plural de die Falle (armadilha); Bauer como plural é de das Bauer (gaiola).",
@@ -102,7 +106,10 @@
     "Rolle": "Rollen",
     "Steuer": "Steuern",
     "Bauer": "Bauern",
-    "Wehe": "Wehen"
+    "Wehe": "Wehen",
+    "DER|Tau": null,
+    "DAS|Gros": "Gros",
+    "DIE|Blonde": "Blonden"
   },
   "add": {
     "_doc": "Palavras que a deduplicação engoliu: a chave era só a grafia, então o homônimo que chegou primeiro ocupou o lugar do outro.",

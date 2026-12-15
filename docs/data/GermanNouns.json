@@ -2,7 +2,7 @@
   "schema": 2,
   "order": "word.lower(),article",
   "count": 11694,
-  "digest": "cc61f7cc1efe197d",
+  "digest": "f24b868ef2de9c89",
   "nouns": [
     {
       "article": "DIE",
@@ -7507,7 +7507,7 @@
     {
       "article": "DIE",
       "word": "Blonde",
-      "plural": "Blonde"
+      "plural": "Blonden"
     },
     {
       "article": "DIE",
@@ -9455,7 +9455,7 @@
       "plural": null
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Chor",
       "plural": "Chöre"
     },
@@ -20607,7 +20607,7 @@
     {
       "article": "DAS",
       "word": "Gros",
-      "plural": "Grosse"
+      "plural": "Gros"
     },
     {
       "article": "DER",
@@ -49095,9 +49095,9 @@
       "plural": "Tatwaffen"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Tau",
-      "plural": "Taue"
+      "plural": null
     },
     {
       "article": "DIE",
@@ -49205,7 +49205,7 @@
       "plural": "Teddys"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Tee",
       "plural": "Tees"
     },
@@ -49380,7 +49380,7 @@
       "plural": "Teleskope"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Teller",
       "plural": "Teller"
     },
