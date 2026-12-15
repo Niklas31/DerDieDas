@@ -10,7 +10,7 @@
 // visitaram o site continuarão servindo a versão antiga do cache.
 
 // <<<GENERATED>>>
-const CACHE = 'ddd-03a2ed7479fb';
+const CACHE = 'ddd-07ce530a9f71';
 const ASSETS = [
   './',
   './css/app.css',
@@ -38,8 +38,8 @@ const ASSETS = [
 // Pacotes de idioma: fora do precache, cacheados sob demanda e versionados um a um,
 // para que um deploy não apague a tradução de quem está offline.
 const PACKS = {
-  './data/lang/en.json': '7c6013258f69',
-  './data/lang/pt-BR.json': '114ac4328770',
+  './data/lang/en.json': '5ddec5fceb53',
+  './data/lang/pt-BR.json': '4812229174af',
 };
 // <<<END GENERATED>>>
 

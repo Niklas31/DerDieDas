@@ -189,33 +189,32 @@ final class AppStore: ObservableObject {
             return SearchResults(exact: [], partial: Array(nouns.prefix(searchResultLimit)))
         }
 
-        var exact: [GermanNoun] = []
+        var exactWords: [GermanNoun] = []
+        var exactTranslations: [GermanNoun] = []
         var partial: [GermanNoun] = []
         let options: String.CompareOptions = [.caseInsensitive, .diacriticInsensitive]
 
-        let filtered = nouns.lazy.filter { noun in
-            noun.word.range(of: trimmedQuery, options: options) != nil
-                || self.translation(for: noun)?.range(of: trimmedQuery, options: options) != nil
-                || noun.article.rawValue.range(of: trimmedQuery, options: options) != nil
-                || (noun.plural?.range(of: trimmedQuery, options: options) != nil)
-        }
+        for noun in nouns {
+            if noun.word.compare(trimmedQuery, options: options) == .orderedSame {
+                exactWords.append(noun)
+                if exactWords.count == searchResultLimit { break }
+                continue
+            }
 
-        for noun in filtered {
-            let wordMatch = noun.word.compare(trimmedQuery, options: options, range: nil, locale: .current) == .orderedSame
-            let translationMatch = self.translation(for: noun)?.compare(trimmedQuery, options: options, range: nil, locale: .current) == .orderedSame
-
-            if wordMatch || translationMatch {
-                exact.append(noun)
-            } else {
+            let translation = self.translation(for: noun)
+            if translation?.compare(trimmedQuery, options: options) == .orderedSame {
+                if exactTranslations.count < searchResultLimit { exactTranslations.append(noun) }
+            } else if partial.count < searchResultLimit &&
+                        (noun.word.range(of: trimmedQuery, options: options) != nil
+                         || translation?.range(of: trimmedQuery, options: options) != nil
+                         || noun.article.rawValue.range(of: trimmedQuery, options: options) != nil
+                         || noun.plural?.range(of: trimmedQuery, options: options) != nil) {
                 partial.append(noun)
             }
-
-            if exact.count + partial.count >= searchResultLimit {
-                break
-            }
         }
 
-        return SearchResults(exact: exact, partial: partial)
+        let exact = exactWords + exactTranslations.prefix(searchResultLimit - exactWords.count)
+        return SearchResults(exact: exact, partial: Array(partial.prefix(searchResultLimit - exact.count)))
     }
 
     func registerSearch(for noun: GermanNoun) {

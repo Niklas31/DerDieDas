@@ -18,26 +18,23 @@ export function searchCategorized(query) {
   }
 
   const q = normalize(trimmed);
-  const exact = [];
+  const exactWords = [];
+  const exactTranslations = [];
   const partial = [];
 
   for (const noun of nouns) {
-    const matches =
-      noun.nWord.includes(q) ||
-      noun.nTranslation.includes(q) ||
-      noun.nArticle.includes(q) ||
-      (noun.nPlural !== '' && noun.nPlural.includes(q));
-
-    if (!matches) continue;
-
-    if (noun.nWord === q || noun.nTranslation === q) {
-      exact.push(noun);
-    } else {
+    if (noun.nWord === q) {
+      exactWords.push(noun);
+      if (exactWords.length === RESULT_LIMIT) break;
+    } else if (noun.nTranslation === q) {
+      if (exactTranslations.length < RESULT_LIMIT) exactTranslations.push(noun);
+    } else if (partial.length < RESULT_LIMIT &&
+               (noun.nWord.includes(q) || noun.nTranslation.includes(q) ||
+                noun.nArticle.includes(q) || noun.nPlural.includes(q))) {
       partial.push(noun);
     }
-
-    if (exact.length + partial.length >= RESULT_LIMIT) break;
   }
 
-  return { exact, partial };
+  const exact = exactWords.concat(exactTranslations.slice(0, RESULT_LIMIT - exactWords.length));
+  return { exact, partial: partial.slice(0, RESULT_LIMIT - exact.length) };
 }

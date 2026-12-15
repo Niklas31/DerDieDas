@@ -59,8 +59,9 @@ export async function loadBase() {
   byNormalizedWord.clear();
   for (const noun of nouns) {
     byKey.set(noun.key, noun);
-    // primeira ocorrência vence, como o `nouns.first { }` do Swift
-    if (!byNormalizedWord.has(noun.nWord)) byNormalizedWord.set(noun.nWord, noun);
+    const matches = byNormalizedWord.get(noun.nWord);
+    if (matches) matches.push(noun);
+    else byNormalizedWord.set(noun.nWord, [noun]);
   }
 
   return nouns;
@@ -130,9 +131,10 @@ export function nounForKey(key) {
   return byKey.get(key);
 }
 
-/** Busca exata por palavra digitada — usada na validação do treino (O(1)). */
-export function nounForWord(word) {
-  return byNormalizedWord.get(normalize(word.trim()));
+/** Busca exata; homônimos válidos para o artigo treinado têm prioridade. */
+export function nounForWord(word, article) {
+  const matches = byNormalizedWord.get(normalize(word.trim()));
+  return matches?.find(noun => noun.article === article) ?? matches?.[0];
 }
 
 export function randomNoun() {

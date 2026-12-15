@@ -12,6 +12,7 @@ struct SearchView: View {
     @EnvironmentObject private var store: AppStore
     @EnvironmentObject private var purchase: PurchaseStore
     @State private var query: String = ""
+    @State private var isSearchPresented = false
     @State private var selectedNoun: GermanNoun?
     @State private var showsTranslation = true
     #if os(iOS) && !targetEnvironment(macCatalyst)
@@ -70,7 +71,9 @@ struct SearchView: View {
                 }
             }
             .navigationTitle("Buscar")
-            .searchable(text: $query, placement: .toolbar, prompt: "Hund, cachorro, DER...")
+            .searchable(text: $query, isPresented: $isSearchPresented,
+                        placement: .toolbar, prompt: "Hund, cachorro, DER...")
+            .scrollDismissesKeyboard(.interactively)
             .sheet(isPresented: $showsPaywall) {
                 PaywallView()
             }
@@ -100,6 +103,7 @@ struct SearchView: View {
             guard reveal(noun) else { return }
             selectedNoun = noun
             query = ""
+            isSearchPresented = false
             store.registerSearch(for: noun)
         } label: {
             HStack(spacing: 12) {

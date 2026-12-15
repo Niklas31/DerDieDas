@@ -47,7 +47,7 @@
       "Bruch": "fratura / quebra",
       "Rolle": "papel / rolo",
       "Wende": "virada / mudança",
-      "Band": "fita / laço",
+      "DAS|Band": "fita / laço",
       "Bauer": "agricultor / camponês",
       "Alter": "idade",
       "Au-pair": "au pair",
@@ -97,7 +97,13 @@
     "Tee": "DER",
     "Teller": "DER",
     "Chor": "DER",
-    "Tau": "DER"
+    "Tau": "DER",
+    "Butter": "DIE",
+    "Kaffee": "DER",
+    "Kredit": "DER",
+    "Mensch": "DER",
+    "Prospekt": "DER",
+    "Zoll": "DER"
   },
   "fix_plural": {
     "_doc": "Plurais que vieram do homônimo errado. Fallen é plural de die Falle (armadilha); Bauer como plural é de das Bauer (gaiola).",
@@ -109,15 +115,396 @@
     "Wehe": "Wehen",
     "DER|Tau": null,
     "DAS|Gros": "Gros",
-    "DIE|Blonde": "Blonden"
+    "DIE|Blonde": "Blonden",
+    "DIE|Butter": null,
+    "DER|Kaffee": "Kaffees",
+    "DER|Kredit": "Kredite",
+    "DER|Mensch": "Menschen",
+    "DER|Prospekt": "Prospekte",
+    "DER|Zoll": "Zölle",
+    "DIE|Jugendliche": "Jugendlichen",
+    "DIE|Erwachsene": "Erwachsenen",
+    "DIE|Verwandte": "Verwandten",
+    "DAS|Service": "Service",
+    "DIE|Bank": "Bänke (Sitzmöbel) / Banken (Geldinstitute)"
   },
   "add": {
-    "_doc": "Palavras que a deduplicação engoliu: a chave era só a grafia, então o homônimo que chegou primeiro ocupou o lugar do outro.",
+    "_doc": "Palavras que a deduplicação engoliu: a chave era só a grafia, então o homônimo que chegou primeiro ocupou o lugar do outro. Inclui vocabulário cotidiano A1/A2 revisado em dezembro de 2026 e homônimos de uso comum.",
     "der-Tag": {
       "article": "DER",
       "word": "Tag",
       "portugueseTranslation": "dia",
       "plural": "Tage"
+    },
+    "das-Angebot": {
+      "article": "DAS",
+      "word": "Angebot",
+      "plural": "Angebote"
+    },
+    "die-Angst": {
+      "article": "DIE",
+      "word": "Angst",
+      "plural": "Ängste"
+    },
+    "der-Anruf": {
+      "article": "DER",
+      "word": "Anruf",
+      "plural": "Anrufe"
+    },
+    "die-Antwort": {
+      "article": "DIE",
+      "word": "Antwort",
+      "plural": "Antworten"
+    },
+    "die-Arbeit": {
+      "article": "DIE",
+      "word": "Arbeit",
+      "plural": "Arbeiten"
+    },
+    "der-Beamte": {
+      "article": "DER",
+      "word": "Beamte",
+      "plural": "Beamten"
+    },
+    "der-Bescheid": {
+      "article": "DER",
+      "word": "Bescheid",
+      "plural": "Bescheide"
+    },
+    "der-Blick": {
+      "article": "DER",
+      "word": "Blick",
+      "plural": "Blicke"
+    },
+    "die-CD": {
+      "article": "DIE",
+      "word": "CD",
+      "plural": "CDs"
+    },
+    "das-E-Book": {
+      "article": "DAS",
+      "word": "E-Book",
+      "plural": "E-Books"
+    },
+    "die-E-Mail": {
+      "article": "DIE",
+      "word": "E-Mail",
+      "plural": "E-Mails"
+    },
+    "das-Ei": {
+      "article": "DAS",
+      "word": "Ei",
+      "plural": "Eier"
+    },
+    "das-Essen": {
+      "article": "DAS",
+      "word": "Essen",
+      "plural": "Essen"
+    },
+    "der-Familienname": {
+      "article": "DER",
+      "word": "Familienname",
+      "plural": "Familiennamen"
+    },
+    "der-Familienstand": {
+      "article": "DER",
+      "word": "Familienstand",
+      "plural": null
+    },
+    "der-Fotoapparat": {
+      "article": "DER",
+      "word": "Fotoapparat",
+      "plural": "Fotoapparate"
+    },
+    "die-Frage": {
+      "article": "DIE",
+      "word": "Frage",
+      "plural": "Fragen"
+    },
+    "die-Frau": {
+      "article": "DIE",
+      "word": "Frau",
+      "plural": "Frauen"
+    },
+    "das-Gleis": {
+      "article": "DAS",
+      "word": "Gleis",
+      "plural": "Gleise"
+    },
+    "die-Halbpension": {
+      "article": "DIE",
+      "word": "Halbpension",
+      "plural": null
+    },
+    "die-Haltestelle": {
+      "article": "DIE",
+      "word": "Haltestelle",
+      "plural": "Haltestellen"
+    },
+    "der-Hamburger": {
+      "article": "DER",
+      "word": "Hamburger",
+      "plural": "Hamburger"
+    },
+    "der-Hausmann": {
+      "article": "DER",
+      "word": "Hausmann",
+      "plural": "Hausmänner"
+    },
+    "das-Kleid": {
+      "article": "DAS",
+      "word": "Kleid",
+      "plural": "Kleider"
+    },
+    "der-Laden": {
+      "article": "DER",
+      "word": "Laden",
+      "plural": "Läden"
+    },
+    "der-Löffel": {
+      "article": "DER",
+      "word": "Löffel",
+      "plural": "Löffel"
+    },
+    "das-Mobiltelefon": {
+      "article": "DAS",
+      "word": "Mobiltelefon",
+      "plural": "Mobiltelefone"
+    },
+    "der-Motorroller": {
+      "article": "DER",
+      "word": "Motorroller",
+      "plural": "Motorroller"
+    },
+    "die-Pflanze": {
+      "article": "DIE",
+      "word": "Pflanze",
+      "plural": "Pflanzen"
+    },
+    "das-Plakat": {
+      "article": "DAS",
+      "word": "Plakat",
+      "plural": "Plakate"
+    },
+    "die-Post": {
+      "article": "DIE",
+      "word": "Post",
+      "plural": null
+    },
+    "der-Pullover": {
+      "article": "DER",
+      "word": "Pullover",
+      "plural": "Pullover"
+    },
+    "die-Reparatur": {
+      "article": "DIE",
+      "word": "Reparatur",
+      "plural": "Reparaturen"
+    },
+    "der-Rest": {
+      "article": "DER",
+      "word": "Rest",
+      "plural": "Reste"
+    },
+    "der-Rundgang": {
+      "article": "DER",
+      "word": "Rundgang",
+      "plural": "Rundgänge"
+    },
+    "der-Rücken": {
+      "article": "DER",
+      "word": "Rücken",
+      "plural": "Rücken"
+    },
+    "die-S-Bahn": {
+      "article": "DIE",
+      "word": "S-Bahn",
+      "plural": "S-Bahnen"
+    },
+    "das-Schiff": {
+      "article": "DAS",
+      "word": "Schiff",
+      "plural": "Schiffe"
+    },
+    "das-Schloss": {
+      "article": "DAS",
+      "word": "Schloss",
+      "plural": "Schlösser"
+    },
+    "das-T-Shirt": {
+      "article": "DAS",
+      "word": "T-Shirt",
+      "plural": "T-Shirts"
+    },
+    "die-Tour": {
+      "article": "DIE",
+      "word": "Tour",
+      "plural": "Touren"
+    },
+    "die-Touristin": {
+      "article": "DIE",
+      "word": "Touristin",
+      "plural": "Touristinnen"
+    },
+    "der-Traum": {
+      "article": "DER",
+      "word": "Traum",
+      "plural": "Träume"
+    },
+    "der-Wagen": {
+      "article": "DER",
+      "word": "Wagen",
+      "plural": "Wagen"
+    },
+    "das-Wiederhören": {
+      "article": "DAS",
+      "word": "Wiederhören",
+      "plural": null
+    },
+    "der-Wunsch": {
+      "article": "DER",
+      "word": "Wunsch",
+      "plural": "Wünsche"
+    },
+    "die-Wäsche": {
+      "article": "DIE",
+      "word": "Wäsche",
+      "plural": null
+    },
+    "das-Öl": {
+      "article": "DAS",
+      "word": "Öl",
+      "plural": "Öle"
+    },
+    "die-U-Bahn": {
+      "article": "DIE",
+      "word": "U-Bahn",
+      "plural": "U-Bahnen"
+    },
+    "das-WLAN": {
+      "article": "DAS",
+      "word": "WLAN",
+      "plural": "WLANs"
+    },
+    "der-Kassenbon": {
+      "article": "DER",
+      "word": "Kassenbon",
+      "plural": "Kassenbons"
+    },
+    "der-Schnuller": {
+      "article": "DER",
+      "word": "Schnuller",
+      "plural": "Schnuller"
+    },
+    "der-Müllbeutel": {
+      "article": "DER",
+      "word": "Müllbeutel",
+      "plural": "Müllbeutel"
+    },
+    "die-Einkaufstasche": {
+      "article": "DIE",
+      "word": "Einkaufstasche",
+      "plural": "Einkaufstaschen"
+    },
+    "der-Geldautomat": {
+      "article": "DER",
+      "word": "Geldautomat",
+      "plural": "Geldautomaten"
+    },
+    "die-Bankkarte": {
+      "article": "DIE",
+      "word": "Bankkarte",
+      "plural": "Bankkarten"
+    },
+    "das-Wechselgeld": {
+      "article": "DAS",
+      "word": "Wechselgeld",
+      "plural": null
+    },
+    "die-SMS": {
+      "article": "DIE",
+      "word": "SMS",
+      "plural": "SMS"
+    },
+    "die-Steckdosenleiste": {
+      "article": "DIE",
+      "word": "Steckdosenleiste",
+      "plural": "Steckdosenleisten"
+    },
+    "der-Paketbote": {
+      "article": "DER",
+      "word": "Paketbote",
+      "plural": "Paketboten"
+    },
+    "die-Fundsache": {
+      "article": "DIE",
+      "word": "Fundsache",
+      "plural": "Fundsachen"
+    },
+    "die-Süßigkeit": {
+      "article": "DIE",
+      "word": "Süßigkeit",
+      "plural": "Süßigkeiten"
+    },
+    "die-Band": {
+      "article": "DIE",
+      "word": "Band",
+      "plural": "Bands"
+    },
+    "der-Band": {
+      "article": "DER",
+      "word": "Band",
+      "plural": "Bände"
+    },
+    "der-Jugendliche": {
+      "article": "DER",
+      "word": "Jugendliche",
+      "plural": "Jugendlichen"
+    },
+    "die-Orange": {
+      "article": "DIE",
+      "word": "Orange",
+      "plural": "Orangen"
+    },
+    "der-Reis": {
+      "article": "DER",
+      "word": "Reis",
+      "plural": null
+    },
+    "die-See": {
+      "article": "DIE",
+      "word": "See",
+      "plural": null
+    },
+    "der-Service": {
+      "article": "DER",
+      "word": "Service",
+      "plural": "Services"
+    },
+    "der-Stift": {
+      "article": "DER",
+      "word": "Stift",
+      "plural": "Stifte"
+    },
+    "der-Teil": {
+      "article": "DER",
+      "word": "Teil",
+      "plural": "Teile"
+    },
+    "der-Verwandte": {
+      "article": "DER",
+      "word": "Verwandte",
+      "plural": "Verwandten"
+    },
+    "der-Schalter": {
+      "article": "DER",
+      "word": "Schalter",
+      "plural": "Schalter"
+    },
+    "der-Erwachsene": {
+      "article": "DER",
+      "word": "Erwachsene",
+      "plural": "Erwachsenen"
     }
   },
   "remove": {
@@ -158,7 +545,6 @@
       "Grimm",
       "Guido",
       "Hans",
-      "Hausmann",
       "Hegel",
       "Henning",
       "Hermann",
@@ -536,6 +922,9 @@
       "Vergewaltiger",
       "Vergewaltigung",
       "Wichser"
+    ],
+    "forma_nao_lematica": [
+      "Erwachsener"
     ]
   }
 }

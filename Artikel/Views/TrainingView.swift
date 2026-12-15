@@ -8,6 +8,8 @@ struct TrainingView: View {
     @State private var currentNoun: GermanNoun?
     @State private var typedAnswer = ""
     @State private var feedback: Feedback?
+    @State private var lastAnsweredNoun: GermanNoun?
+    @State private var declensionsNoun: GermanNoun?
 
     /// O acerto vem como dado, não como formato do texto.
     ///
@@ -83,6 +85,21 @@ struct TrainingView: View {
                     .listRowBackground(Color.clear)
                 }
 
+                if let lastAnsweredNoun {
+                    Section("Última resposta") {
+                        Button {
+                            declensionsNoun = lastAnsweredNoun
+                        } label: {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Label("Ver declinações", systemImage: "tablecells")
+                                Text("\(lastAnsweredNoun.article.rawValue.lowercased()) \(lastAnsweredNoun.word)")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                }
+
                 if reachedLimit && !purchase.isPro {
                     Section {
                         VStack(spacing: 12) {
@@ -133,6 +150,23 @@ struct TrainingView: View {
             .sheet(isPresented: $showsPaywall) {
                 PaywallView()
             }
+            .sheet(item: $declensionsNoun) { noun in
+                NavigationStack {
+                    List {
+                        WordExamplesView(noun: noun, meaning: store.translation(for: noun),
+                                         language: store.translationLanguage, showsTranslation: showsTranslation,
+                                         declensionsOnly: true)
+                            .padding(.vertical, 8)
+                    }
+                    .navigationTitle("\(noun.article.rawValue.lowercased()) \(noun.word)")
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("Fechar") { declensionsNoun = nil }
+                        }
+                    }
+                }
+            }
             .onAppear {
                 // Quem é Pro nunca fica travado, mesmo que tenha batido o limite antes de comprar.
                 if currentNoun == nil && (purchase.isPro || !reachedLimit) {
@@ -149,7 +183,8 @@ struct TrainingView: View {
                 }
             }
             .onChange(of: mode) {
-                resetAnswer()
+                lastAnsweredNoun = nil
+                resetAnswer(keepsFeedback: false)
             }
         }
     }
@@ -229,6 +264,7 @@ struct TrainingView: View {
 
     private func submitArticle(_ article: GermanArticle, for noun: GermanNoun) {
         let isCorrect = article == noun.article
+        lastAnsweredNoun = noun
         store.recordPractice(noun: noun, isCorrect: isCorrect)
         feedback = Feedback(
             text: isCorrect ? String(localized: "Correto") : String(localized: "Era \(noun.article.rawValue)"),
@@ -239,10 +275,12 @@ struct TrainingView: View {
 
     private func submitWord(for noun: GermanNoun) {
         let answer = typedAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
-        let matchingNoun = store.nouns.first { candidate in
+        let matches = store.nouns.lazy.filter { candidate in
             answer.compare(candidate.word, options: [.caseInsensitive, .diacriticInsensitive]) == .orderedSame
         }
+        let matchingNoun = matches.first { $0.article == noun.article } ?? matches.first
         let isCorrect = matchingNoun?.article == noun.article
+        lastAnsweredNoun = matchingNoun
 
         store.recordPractice(noun: matchingNoun ?? noun, isCorrect: isCorrect)
 

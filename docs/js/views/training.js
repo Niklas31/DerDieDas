@@ -192,7 +192,7 @@ function submitWord() {
   const answer = answerInput.value.trim();
   if (!answer) return;
 
-  const match = nounForWord(answer);
+  const match = nounForWord(answer, currentNoun.article);
   const isCorrect = match?.article === currentNoun.article;
 
   recordPractice(match ?? currentNoun, isCorrect);

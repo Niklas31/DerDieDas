@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "order": "word.lower(),article",
-  "count": 11694,
-  "digest": "f24b868ef2de9c89",
+  "count": 11767,
+  "digest": "4cfde7ec2d91dc75",
   "nouns": [
     {
       "article": "DIE",
@@ -1880,6 +1880,11 @@
       "plural": "Angaben"
     },
     {
+      "article": "DAS",
+      "word": "Angebot",
+      "plural": "Angebote"
+    },
+    {
       "article": "DIE",
       "word": "Angehörige",
       "plural": "Angehörige"
@@ -1963,6 +1968,11 @@
       "article": "DER",
       "word": "Angriff",
       "plural": "Angriffe"
+    },
+    {
+      "article": "DIE",
+      "word": "Angst",
+      "plural": "Ängste"
     },
     {
       "article": "DER",
@@ -2196,6 +2206,11 @@
     },
     {
       "article": "DER",
+      "word": "Anruf",
+      "plural": "Anrufe"
+    },
+    {
+      "article": "DER",
       "word": "Anrufbeantworter",
       "plural": "Anrufbeantworter"
     },
@@ -2413,6 +2428,11 @@
       "article": "DER",
       "word": "Antritt",
       "plural": "Antritte"
+    },
+    {
+      "article": "DIE",
+      "word": "Antwort",
+      "plural": "Antworten"
     },
     {
       "article": "DER",
@@ -2633,6 +2653,11 @@
       "article": "DER",
       "word": "Araber",
       "plural": "Araber"
+    },
+    {
+      "article": "DIE",
+      "word": "Arbeit",
+      "plural": "Arbeiten"
     },
     {
       "article": "DER",
@@ -4835,6 +4860,16 @@
       "plural": "Bänder"
     },
     {
+      "article": "DER",
+      "word": "Band",
+      "plural": "Bände"
+    },
+    {
+      "article": "DIE",
+      "word": "Band",
+      "plural": "Bands"
+    },
+    {
       "article": "DIE",
       "word": "Bandbreite",
       "plural": "Bandbreiten"
@@ -4852,7 +4887,7 @@
     {
       "article": "DIE",
       "word": "Bank",
-      "plural": "Bänke"
+      "plural": "Bänke (Sitzmöbel) / Banken (Geldinstitute)"
     },
     {
       "article": "DER",
@@ -4868,6 +4903,11 @@
       "article": "DER",
       "word": "Bankier",
       "plural": "Bankiers"
+    },
+    {
+      "article": "DIE",
+      "word": "Bankkarte",
+      "plural": "Bankkarten"
     },
     {
       "article": "DAS",
@@ -5313,6 +5353,11 @@
       "article": "DER",
       "word": "Beamer",
       "plural": "Beamer"
+    },
+    {
+      "article": "DER",
+      "word": "Beamte",
+      "plural": "Beamten"
     },
     {
       "article": "DER",
@@ -6223,6 +6268,11 @@
       "article": "DIE",
       "word": "Beschaffung",
       "plural": "Beschaffungen"
+    },
+    {
+      "article": "DER",
+      "word": "Bescheid",
+      "plural": "Bescheide"
     },
     {
       "article": "DIE",
@@ -7413,6 +7463,11 @@
       "article": "DER",
       "word": "Blender",
       "plural": "Blender"
+    },
+    {
+      "article": "DER",
+      "word": "Blick",
+      "plural": "Blicke"
     },
     {
       "article": "DIE",
@@ -8735,9 +8790,9 @@
       "plural": "Butt"
     },
     {
-      "article": "DAS",
+      "article": "DIE",
       "word": "Butter",
-      "plural": "Butters"
+      "plural": null
     },
     {
       "article": "DER",
@@ -9113,6 +9168,11 @@
       "article": "DER",
       "word": "CB-Funk",
       "plural": null
+    },
+    {
+      "article": "DIE",
+      "word": "CD",
+      "plural": "CDs"
     },
     {
       "article": "DER",
@@ -12256,6 +12316,16 @@
     },
     {
       "article": "DAS",
+      "word": "E-Book",
+      "plural": "E-Books"
+    },
+    {
+      "article": "DIE",
+      "word": "E-Mail",
+      "plural": "E-Mails"
+    },
+    {
+      "article": "DAS",
       "word": "Eagle",
       "plural": "Eagles"
     },
@@ -12498,6 +12568,11 @@
       "article": "DIE",
       "word": "Ehrung",
       "plural": "Ehrungen"
+    },
+    {
+      "article": "DAS",
+      "word": "Ei",
+      "plural": "Eier"
     },
     {
       "article": "DIE",
@@ -12813,6 +12888,11 @@
       "article": "DER",
       "word": "Einkauf",
       "plural": "Einkäufe"
+    },
+    {
+      "article": "DIE",
+      "word": "Einkaufstasche",
+      "plural": "Einkaufstaschen"
     },
     {
       "article": "DER",
@@ -14450,9 +14530,14 @@
       "plural": null
     },
     {
+      "article": "DER",
+      "word": "Erwachsene",
+      "plural": "Erwachsenen"
+    },
+    {
       "article": "DIE",
       "word": "Erwachsene",
-      "plural": "Erwachsene"
+      "plural": "Erwachsenen"
     },
     {
       "article": "DAS",
@@ -14463,11 +14548,6 @@
       "article": "DIE",
       "word": "Erwachsenenbildung",
       "plural": null
-    },
-    {
-      "article": "DER",
-      "word": "Erwachsener",
-      "plural": "Erwachsene"
     },
     {
       "article": "DIE",
@@ -14648,6 +14728,11 @@
       "article": "DAS",
       "word": "Essay",
       "plural": "Essays"
+    },
+    {
+      "article": "DAS",
+      "word": "Essen",
+      "plural": "Essen"
     },
     {
       "article": "DIE",
@@ -15435,9 +15520,19 @@
       "plural": null
     },
     {
+      "article": "DER",
+      "word": "Familienname",
+      "plural": "Familiennamen"
+    },
+    {
       "article": "DIE",
       "word": "Familienpolitik",
       "plural": "Familienpolitiken"
+    },
+    {
+      "article": "DER",
+      "word": "Familienstand",
+      "plural": null
     },
     {
       "article": "DAS",
@@ -16901,6 +16996,11 @@
     },
     {
       "article": "DER",
+      "word": "Fotoapparat",
+      "plural": "Fotoapparate"
+    },
+    {
+      "article": "DER",
       "word": "Fotograf",
       "plural": "Fotografen"
     },
@@ -16958,6 +17058,11 @@
       "article": "DAS",
       "word": "Fracking",
       "plural": null
+    },
+    {
+      "article": "DIE",
+      "word": "Frage",
+      "plural": "Fragen"
     },
     {
       "article": "DER",
@@ -17048,6 +17153,11 @@
       "article": "DIE",
       "word": "Französin",
       "plural": "Französinnen"
+    },
+    {
+      "article": "DIE",
+      "word": "Frau",
+      "plural": "Frauen"
     },
     {
       "article": "DAS",
@@ -17508,6 +17618,11 @@
       "article": "DER",
       "word": "Fundort",
       "plural": "Fundorte"
+    },
+    {
+      "article": "DIE",
+      "word": "Fundsache",
+      "plural": "Fundsachen"
     },
     {
       "article": "DIE",
@@ -18763,6 +18878,11 @@
       "article": "DIE",
       "word": "Geldanlage",
       "plural": "Geldanlagen"
+    },
+    {
+      "article": "DER",
+      "word": "Geldautomat",
+      "plural": "Geldautomaten"
     },
     {
       "article": "DER",
@@ -20120,6 +20240,11 @@
       "plural": "Gleichungen"
     },
     {
+      "article": "DAS",
+      "word": "Gleis",
+      "plural": "Gleise"
+    },
+    {
       "article": "DER",
       "word": "Gletscher",
       "plural": "Gletscher"
@@ -21346,6 +21471,11 @@
     },
     {
       "article": "DIE",
+      "word": "Halbpension",
+      "plural": null
+    },
+    {
+      "article": "DIE",
       "word": "Halbzeit",
       "plural": "Halbzeiten"
     },
@@ -21416,8 +21546,18 @@
     },
     {
       "article": "DIE",
+      "word": "Haltestelle",
+      "plural": "Haltestellen"
+    },
+    {
+      "article": "DIE",
       "word": "Haltung",
       "plural": "Haltungen"
+    },
+    {
+      "article": "DER",
+      "word": "Hamburger",
+      "plural": "Hamburger"
     },
     {
       "article": "DER",
@@ -21908,6 +22048,11 @@
       "article": "DIE",
       "word": "Haushälterin",
       "plural": "Haushälterinnen"
+    },
+    {
+      "article": "DER",
+      "word": "Hausmann",
+      "plural": "Hausmänner"
     },
     {
       "article": "DER",
@@ -25135,9 +25280,14 @@
       "plural": "Jugendherbergen"
     },
     {
+      "article": "DER",
+      "word": "Jugendliche",
+      "plural": "Jugendlichen"
+    },
+    {
       "article": "DIE",
       "word": "Jugendliche",
-      "plural": "Jugendliche"
+      "plural": "Jugendlichen"
     },
     {
       "article": "DER",
@@ -25340,7 +25490,7 @@
       "plural": "Kaffe"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Kaffee",
       "plural": "Kaffees"
     },
@@ -25848,6 +25998,11 @@
       "article": "DIE",
       "word": "Kasse",
       "plural": "Kassen"
+    },
+    {
+      "article": "DER",
+      "word": "Kassenbon",
+      "plural": "Kassenbons"
     },
     {
       "article": "DIE",
@@ -26698,6 +26853,11 @@
       "article": "DAS",
       "word": "Kleeblatt",
       "plural": "Kleeblätter"
+    },
+    {
+      "article": "DAS",
+      "word": "Kleid",
+      "plural": "Kleider"
     },
     {
       "article": "DER",
@@ -28175,9 +28335,9 @@
       "plural": "Krebserkrankungen"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Kredit",
-      "plural": "Kredits"
+      "plural": "Kredite"
     },
     {
       "article": "DAS",
@@ -29173,6 +29333,11 @@
       "article": "DAS",
       "word": "Ladekabel",
       "plural": "Ladekabel"
+    },
+    {
+      "article": "DER",
+      "word": "Laden",
+      "plural": "Läden"
     },
     {
       "article": "DIE",
@@ -31035,6 +31200,11 @@
       "plural": "Läufer"
     },
     {
+      "article": "DER",
+      "word": "Löffel",
+      "plural": "Löffel"
+    },
+    {
       "article": "DAS",
       "word": "Lösegeld",
       "plural": "Lösegelder"
@@ -32330,9 +32500,9 @@
       "plural": "Mensen"
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Mensch",
-      "plural": "Menscher"
+      "plural": "Menschen"
     },
     {
       "article": "DAS",
@@ -33320,6 +33490,11 @@
       "plural": "Mobilitäten"
     },
     {
+      "article": "DAS",
+      "word": "Mobiltelefon",
+      "plural": "Mobiltelefone"
+    },
+    {
       "article": "DER",
       "word": "Mod",
       "plural": "Mods"
@@ -33643,6 +33818,11 @@
       "article": "DER",
       "word": "Motorradfahrer",
       "plural": "Motorradfahrer"
+    },
+    {
+      "article": "DER",
+      "word": "Motorroller",
+      "plural": "Motorroller"
     },
     {
       "article": "DER",
@@ -34038,6 +34218,11 @@
       "article": "DIE",
       "word": "Müllabfuhr",
       "plural": "Müllabfuhren"
+    },
+    {
+      "article": "DER",
+      "word": "Müllbeutel",
+      "plural": "Müllbeutel"
     },
     {
       "article": "DER",
@@ -36090,6 +36275,11 @@
       "plural": "Orange"
     },
     {
+      "article": "DIE",
+      "word": "Orange",
+      "plural": "Orangen"
+    },
+    {
       "article": "DER",
       "word": "Orangensaft",
       "plural": "Orangensäfte"
@@ -36428,6 +36618,11 @@
       "article": "DAS",
       "word": "Paket",
       "plural": "Pakete"
+    },
+    {
+      "article": "DER",
+      "word": "Paketbote",
+      "plural": "Paketboten"
     },
     {
       "article": "DER",
@@ -37345,6 +37540,11 @@
       "plural": "Pfirsiche"
     },
     {
+      "article": "DIE",
+      "word": "Pflanze",
+      "plural": "Pflanzen"
+    },
+    {
       "article": "DAS",
       "word": "Pflanzenschutzmittel",
       "plural": "Pflanzenschutzmittel"
@@ -37723,6 +37923,11 @@
       "article": "DIE",
       "word": "Plage",
       "plural": "Plagen"
+    },
+    {
+      "article": "DAS",
+      "word": "Plakat",
+      "plural": "Plakate"
     },
     {
       "article": "DIE",
@@ -38313,6 +38518,11 @@
       "article": "DIE",
       "word": "Posse",
       "plural": "Possen"
+    },
+    {
+      "article": "DIE",
+      "word": "Post",
+      "plural": null
     },
     {
       "article": "DAS",
@@ -38940,7 +39150,7 @@
       "plural": null
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Prospekt",
       "plural": "Prospekte"
     },
@@ -39308,6 +39518,11 @@
       "article": "DAS",
       "word": "Puff",
       "plural": "Puffs"
+    },
+    {
+      "article": "DER",
+      "word": "Pullover",
+      "plural": "Pullover"
     },
     {
       "article": "DER",
@@ -40790,6 +41005,11 @@
       "plural": "Reiser"
     },
     {
+      "article": "DER",
+      "word": "Reis",
+      "plural": null
+    },
+    {
       "article": "DIE",
       "word": "Reise",
       "plural": "Reisen"
@@ -41025,6 +41245,11 @@
       "plural": "Reorganisationen"
     },
     {
+      "article": "DIE",
+      "word": "Reparatur",
+      "plural": "Reparaturen"
+    },
+    {
       "article": "DAS",
       "word": "Repertoire",
       "plural": "Repertoires"
@@ -41143,6 +41368,11 @@
       "article": "DIE",
       "word": "Ressource",
       "plural": "Ressourcen"
+    },
+    {
+      "article": "DER",
+      "word": "Rest",
+      "plural": "Reste"
     },
     {
       "article": "DAS",
@@ -41925,6 +42155,11 @@
       "plural": "Rundfunkbeiträge"
     },
     {
+      "article": "DER",
+      "word": "Rundgang",
+      "plural": "Rundgänge"
+    },
+    {
       "article": "DIE",
       "word": "Rundreise",
       "plural": "Rundreisen"
@@ -42018,6 +42253,11 @@
       "article": "DER",
       "word": "Rückblick",
       "plural": "Rückblicke"
+    },
+    {
+      "article": "DER",
+      "word": "Rücken",
+      "plural": "Rücken"
     },
     {
       "article": "DER",
@@ -42173,6 +42413,11 @@
       "article": "DIE",
       "word": "Rüstungsindustrie",
       "plural": "Rüstungsindustrien"
+    },
+    {
+      "article": "DIE",
+      "word": "S-Bahn",
+      "plural": "S-Bahnen"
     },
     {
       "article": "DER",
@@ -42755,6 +43000,11 @@
       "plural": "Schallplatten"
     },
     {
+      "article": "DER",
+      "word": "Schalter",
+      "plural": "Schalter"
+    },
+    {
       "article": "DIE",
       "word": "Schaltung",
       "plural": "Schaltungen"
@@ -43028,6 +43278,11 @@
       "article": "DER",
       "word": "Schießstand",
       "plural": "Schießstände"
+    },
+    {
+      "article": "DAS",
+      "word": "Schiff",
+      "plural": "Schiffe"
     },
     {
       "article": "DIE",
@@ -43325,6 +43580,11 @@
       "plural": "Schlitze"
     },
     {
+      "article": "DAS",
+      "word": "Schloss",
+      "plural": "Schlösser"
+    },
+    {
       "article": "DER",
       "word": "Schlosser",
       "plural": "Schlosser"
@@ -43608,6 +43868,11 @@
       "article": "DER",
       "word": "Schnitzer",
       "plural": "Schnitzer"
+    },
+    {
+      "article": "DER",
+      "word": "Schnuller",
+      "plural": "Schnuller"
     },
     {
       "article": "DER",
@@ -44430,6 +44695,11 @@
       "plural": "Seen"
     },
     {
+      "article": "DIE",
+      "word": "See",
+      "plural": null
+    },
+    {
       "article": "DER",
       "word": "See-Elefant",
       "plural": "See-Elefanten"
@@ -44941,6 +45211,11 @@
     },
     {
       "article": "DAS",
+      "word": "Service",
+      "plural": "Service"
+    },
+    {
+      "article": "DER",
       "word": "Service",
       "plural": "Services"
     },
@@ -45538,6 +45813,11 @@
       "article": "DER",
       "word": "Smoothie",
       "plural": "Smoothies"
+    },
+    {
+      "article": "DIE",
+      "word": "SMS",
+      "plural": "SMS"
     },
     {
       "article": "DER",
@@ -47380,6 +47660,11 @@
       "plural": "Steckdosen"
     },
     {
+      "article": "DIE",
+      "word": "Steckdosenleiste",
+      "plural": "Steckdosenleisten"
+    },
+    {
       "article": "DER",
       "word": "Stecker",
       "plural": "Stecker"
@@ -47641,6 +47926,11 @@
     },
     {
       "article": "DAS",
+      "word": "Stift",
+      "plural": "Stifte"
+    },
+    {
+      "article": "DER",
       "word": "Stift",
       "plural": "Stifte"
     },
@@ -48715,9 +49005,19 @@
       "plural": "Süßen"
     },
     {
+      "article": "DIE",
+      "word": "Süßigkeit",
+      "plural": "Süßigkeiten"
+    },
+    {
       "article": "DAS",
       "word": "Süßwasser",
       "plural": "Süßwasser"
+    },
+    {
+      "article": "DAS",
+      "word": "T-Shirt",
+      "plural": "T-Shirts"
     },
     {
       "article": "DER",
@@ -49261,6 +49561,11 @@
     },
     {
       "article": "DAS",
+      "word": "Teil",
+      "plural": "Teile"
+    },
+    {
+      "article": "DER",
       "word": "Teil",
       "plural": "Teile"
     },
@@ -50205,6 +50510,11 @@
       "plural": "Touchscreens"
     },
     {
+      "article": "DIE",
+      "word": "Tour",
+      "plural": "Touren"
+    },
+    {
       "article": "DER",
       "word": "Tourismus",
       "plural": null
@@ -50218,6 +50528,11 @@
       "article": "DIE",
       "word": "Touristik",
       "plural": null
+    },
+    {
+      "article": "DIE",
+      "word": "Touristin",
+      "plural": "Touristinnen"
     },
     {
       "article": "DER",
@@ -50403,6 +50718,11 @@
       "article": "DAS",
       "word": "Trauerspiel",
       "plural": "Trauerspiele"
+    },
+    {
+      "article": "DER",
+      "word": "Traum",
+      "plural": "Träume"
     },
     {
       "article": "DAS",
@@ -50998,6 +51318,11 @@
       "article": "DIE",
       "word": "Tüte",
       "plural": "Tüten"
+    },
+    {
+      "article": "DIE",
+      "word": "U-Bahn",
+      "plural": "U-Bahnen"
     },
     {
       "article": "DIE",
@@ -53415,9 +53740,14 @@
       "plural": "Verwandlungen"
     },
     {
+      "article": "DER",
+      "word": "Verwandte",
+      "plural": "Verwandten"
+    },
+    {
       "article": "DIE",
       "word": "Verwandte",
-      "plural": "Verwandte"
+      "plural": "Verwandten"
     },
     {
       "article": "DER",
@@ -54566,6 +54896,11 @@
     },
     {
       "article": "DER",
+      "word": "Wagen",
+      "plural": "Wagen"
+    },
+    {
+      "article": "DER",
       "word": "Waggon",
       "plural": "Waggons"
     },
@@ -55098,6 +55433,11 @@
       "article": "DIE",
       "word": "Website",
       "plural": "Websites"
+    },
+    {
+      "article": "DAS",
+      "word": "Wechselgeld",
+      "plural": null
     },
     {
       "article": "DER",
@@ -55996,6 +56336,11 @@
     },
     {
       "article": "DAS",
+      "word": "Wiederhören",
+      "plural": null
+    },
+    {
+      "article": "DAS",
       "word": "Wiedersehen",
       "plural": "Wiedersehen"
     },
@@ -56400,6 +56745,11 @@
       "plural": "Witze-Erzähler"
     },
     {
+      "article": "DAS",
+      "word": "WLAN",
+      "plural": "WLANs"
+    },
+    {
       "article": "DER",
       "word": "WM-Ball",
       "plural": "WM-Bälle"
@@ -56690,6 +57040,11 @@
       "plural": "Wunderkinder"
     },
     {
+      "article": "DER",
+      "word": "Wunsch",
+      "plural": "Wünsche"
+    },
+    {
       "article": "DAS",
       "word": "Wunschdenken",
       "plural": null
@@ -56768,6 +57123,11 @@
       "article": "DER",
       "word": "Wärter",
       "plural": "Wärter"
+    },
+    {
+      "article": "DIE",
+      "word": "Wäsche",
+      "plural": null
     },
     {
       "article": "DAS",
@@ -57490,9 +57850,9 @@
       "plural": null
     },
     {
-      "article": "DAS",
+      "article": "DER",
       "word": "Zoll",
-      "plural": "Zoll"
+      "plural": "Zölle"
     },
     {
       "article": "DER",
@@ -58243,6 +58603,11 @@
       "article": "DIE",
       "word": "Ökumene",
       "plural": "Ökumenen"
+    },
+    {
+      "article": "DAS",
+      "word": "Öl",
+      "plural": "Öle"
     },
     {
       "article": "DAS",

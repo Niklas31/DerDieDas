@@ -10,18 +10,8 @@ struct RootTabView: View {
     @State private var selectedTab: AppTab = .search
 
     var body: some View {
-        // A aba de busca que vira campo de texto é exclusiva do iOS; no visionOS
-        // o TabView já é um painel lateral e não tem esse comportamento.
-        #if os(iOS)
-        if #available(iOS 26.0, *) {
-            tabs
-                .tabViewSearchActivation(.searchTabSelection)
-        } else {
-            tabs
-        }
-        #else
+        // Uma aba normal não volta para a aba anterior ao fechar a busca no iOS 26+.
         tabs
-        #endif
     }
 
     private var tabs: some View {
@@ -34,7 +24,7 @@ struct RootTabView: View {
                 TrainingView()
             }
 
-            Tab(value: .search, role: .search) {
+            Tab("Buscar", systemImage: "magnifyingglass", value: .search) {
                 SearchView()
             }
         }
